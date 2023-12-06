@@ -8,7 +8,7 @@ Supertag is any internal Notion link that:
 
 
 **SUPERTAGS Database**<br>
-SUPERTAGS Database is the place where all the supertags live. If a supertag is created anywhere in the workspace, we'll move them to SUPERTAGS Database.
+SUPERTAGS Database is the place where all the supertags live. If a supertag is created anywhere in the workspace, we'll move them to SUPERTAGS Database during compilation.
 <br>
 <br>
 ## Rules
