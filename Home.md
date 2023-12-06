@@ -5,8 +5,6 @@ Welcome to the notion-super-tags wiki!
 Supertag is any internal Notion link that:
 1. Starts with "_" underscore (e.g. _sales-and-marketing, _sales and marketing, _salesAndMarketing). And,
 2. Is type "mention".
-<br>
-<br>
 **SUPERTAGS Database**<br>
 SUPERTAGS Database is the place where all the supertags live. If a supertag is created anywhere in the workspace, we'll move them to SUPERTAGS Database.
 <br>
