@@ -24,5 +24,5 @@ Example: Let's say you've a supertag named _marketing-and-sales. You call the su
 
 ## User Flows
 
-What if a user deletes the supertag from the block after compilation (i.e. block has already been appended to the supertag homepage and then user deletes the supertag from the block)? What will happen after the next compilation?<br>
+**What if a user deletes the supertag from the block after compilation (i.e. block has already been appended to the supertag homepage and then user deletes the supertag from the block)? What will happen after the next compilation?**<br>
 Nothing. Once a block has been appended to the supertag homepage, we don't touch it. This is because, user could have re-structured the homepage by adding more elements or changing the ordering of the blocks. If user doesn't want the block in the supertag homepage, they have to manually clean it up.
