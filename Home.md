@@ -4,7 +4,10 @@ Welcome to the notion-super-tags wiki!
 **supertag**<br>
 Supertag is any internal Notion link that:
 1. Starts with "_" underscore (e.g. _sales-and-marketing, _sales and marketing, _salesAndMarketing). And,
-2. Is type "mention".
+2. Is type "mention". And,
+3. (Kind of) Lives in the SUPERTAGS Database.
+
+GOTCHA: If you have a supertag which starts with "_" and of type mention, but declared outside of the SUPERTAGS Database, then we'll automatically move it to the SUPERTAGS Database on the next run (given that there're no blocks within that supertag).
 
 
 **SUPERTAGS Database**<br>
